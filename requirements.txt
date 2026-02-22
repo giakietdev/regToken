@@ -1,0 +1,10 @@
+pystyle
+pyperclip
+pyautogui
+keyboard
+httpx
+beautifulsoup4
+pystyle
+requests
+urllib3
+tls-client

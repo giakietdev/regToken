@@ -1,0 +1,31 @@
+{
+  "FireFoxPath": "C:\\Program Files\\Mozilla Firefox\\private_browsing.exe",
+  "edgePath": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "bravePath": "C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+  "coccocPath": "C:\\Program Files\\CocCoc\\Browser\\Application\\browser.exe",
+  "operaPath": "C:\\Users\\kiet0\\AppData\\Local\\Programs\\Opera\\opera.exe",
+  "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "urlRegisterDiscord": "https://discord.com/register",
+  "displayName": "Hoang Gia Kiet",
+  "userName": "hoanggiakietnehihj1679",
+  "password": "hoanggiakiet0507",
+  "mailverify": "None",
+  "domain": [
+    "@anypsd.com",
+    "@tenvil.com",
+    "@amozix.com",
+    "@maxric.com"
+  ],
+  "rdIcon": "false",
+  "rdIconStyle": "sau",
+  "webhookLog": "false",
+  "webhookUrl": "https://discord.com/api/webhooks/1424114471659638926/JW18LP_xh-sm4ApaGcTtLY2ULFozqB3x-Jv6vwZftVsBnXO4imubfp_Xz0O_FTTO80Ib",
+  "autoAcceptInvite": "false",
+  "setBio": "false",
+  "setPronouns": "false",
+  "setGuildTag": "false",
+  "linkGuildTagServer": "https://discord.gg/trunggianstore",
+  "savedInviteLinks": [
+  ],
+  "vpns": "false"
+}

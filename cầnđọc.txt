@@ -1,0 +1,31 @@
+
+
+đầu tiền tải firefox và 1.1.1.1
+link firefox: https://www.firefox.com/vi/?utm_campaign=SET_DEFAULT_BROWSER
+link 1.1.1.1: https://one.one.one.one/
+
+sau đó vào firefox tải https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/
+dán code từ file gettoken.js vào tiện ích đã tải 
+
+chạy file setup.bat (để cài các thư viện cần thiết) bắt buộc (chỉ cần chạy 1 lần duy nhất khi mua tool về)
+
+sửa config nếu muốn 
+phần   "FireFoxPath": "C:\\Program Files\\Mozilla Firefox\\private_browsing.exe", (nếu máy b đường đẫn path khác thì điền vào ko thì thôi)
+  "displayName": "hoang gia kiet",  (tên token)
+  "userName": "hoanggiakiet",  (username cái này ko cần đổi ở đây mà hãy đổi ở file modules/rdusername.py)
+  "password": "hoanggiakiet0507",   (password)
+  "createNext": "yes"  (yes để khi hết thời gian chờ sẽ tự động tạo tiếp), no là dừng ko tạo nữa
+
+còn   "mailverify": "hotmail.py" (đặc biệt quan trọng) nếu tmail.py lỗi (web lấy mail free bị sập) thì chuyển sang file hotmail.py dùng mail mua mail này rẻ chỉ 249đ/1 mail thôi (https://taphoammo.net/gian-hang/hotmail-trusted-a-ngam-sieu-trau-live-vinh-vien-a-bat-oauth2-s_573487) điền mail vào file email.txt  mỗi mail 1 dòng
+file hotmail.py chỉ là phương pháp dự dòng nếu file tmail.py bị lỗi (ko khuyến nghị dùng hotmail.py trừ khi m thừa tiền =))))))))))))))
+
+vậy là ok chạy được rồi
+
+
+
+tiện ích giải hcaptcha auto https://addons.mozilla.org/vi/firefox/addon/yescaptcha-assistant/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search (mở link này trong firefox để tải)
+
+
+
+
+
